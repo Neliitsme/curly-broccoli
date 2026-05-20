@@ -1,8 +1,15 @@
 # VerstaTestApp
 
-Веб-приложение для управления заказами. Стек: .NET 9 (ASP.NET Core Web API) + React (Vite + TypeScript + MUI) + PostgreSQL.
+Веб-приложение для управления заказами. Стек: .NET 9 (ASP.NET Core Web API) + React (Vite + TypeScript + MUI) +
+PostgreSQL.
 
 ## Скриншоты
+
+<img src="media/1.png" width="800">
+
+<img src="media/2.png" width="800">
+
+<img src="media/3.png" width="800">
 
 ## Требования
 
@@ -12,12 +19,6 @@
 - dotnet-ef
 
 ## Запуск
-
-<img src="media/1.png" width="800">
-
-<img src="media/2.png" width="800">
-
-<img src="media/3.png" width="800">
 
 ### 1. База данных
 
